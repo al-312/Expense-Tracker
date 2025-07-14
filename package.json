@@ -1,0 +1,41 @@
+{
+  "name": "expense-tracker-backend",
+  "version": "1.0.0",
+  "main": "main.ts",
+  "scripts": {
+    "dev": " node -r ts-node/register --watch --env-file=.env src/main.ts",
+    "start": "node --env-file=./environments/.env.prod dist/index.js",
+    "build": "tsc",
+    "lint": "eslint src//*.ts",
+    "lint:fix": "eslint src//*.ts --fix",
+    "format": "prettier --write \"src/**/*.{ts,js,json}\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.30.0",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.0.8",
+    "@typescript-eslint/eslint-plugin": "^8.35.1",
+    "@typescript-eslint/parser": "^8.35.1",
+    "eslint": "^9.30.0",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-prettier": "^5.5.1",
+    "globals": "^16.2.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.35.1"
+  },
+  "dependencies": {
+    "argon2": "^0.43.0",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.16.1",
+    "zod": "^3.25.76"
+  }
+}
