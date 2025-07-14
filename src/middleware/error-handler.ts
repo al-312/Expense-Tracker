@@ -1,7 +1,7 @@
 import {INext, IRequest, IResponse} from "../types";
 import {CustomError} from "../error/custom-error";
 
-export const errorHandler = (err: unknown, req: IRequest, res: IResponse, next: INext) => {
+export const errorHandler = (err: unknown, _req: IRequest, res: IResponse, _next: INext) => {
     if (err instanceof CustomError) {
         res.status(err.code).json({
             success: false,

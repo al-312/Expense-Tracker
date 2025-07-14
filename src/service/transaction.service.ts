@@ -24,7 +24,7 @@ export const updateTransaction = async (userId: string, id: string, data: update
     if (!isValid) {
         throw new CustomError(400, "Invalid transaction", {})
     }
-    return Transaction.findByIdAndUpdate(id);
+    return Transaction.findByIdAndUpdate(id, data);
 
 }
 
